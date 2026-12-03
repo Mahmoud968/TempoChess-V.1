@@ -1,20 +1,31 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# ♟️ Tempo - Real-Time Chess
 
-# Run and deploy your AI Studio app
+A real-time chess game where pieces move simultaneously without turns, featuring a per-piece cooldown system, an AI opponent, and online multiplayer.
 
-This contains everything you need to run your app locally.
+## 🎮 Play Now
+You can play the game directly in your browser:
+**[https://mahmoud968.github.io/TempoChess/](https://mahmoud968.github.io/TempoChess/)**
 
-View your app in AI Studio: https://ai.studio/apps/8b6e983f-2970-4630-9093-4be926070c19
+## 🕹️ Rules of the Game
+- **No Turns:** Both sides can move their pieces at any time.
+- **Cooldown:** After a piece moves, it must wait **5 seconds** before it can move again.
+- **Basic Moves Only:** No Castling, No En Passant, and No Pawn Promotion. Just standard piece movement and capturing.
+- **Win Condition:** Capture the opponent's King!
 
-## Run Locally
+## ✨ Features
+- Play against a smart AI opponent (with selectable difficulty).
+- Play online with a friend using a simple Room Code (P2P via PeerJS).
+- **Flip Board:** The board automatically flips for the Black player in online mode.
+- Real-time cooldown indicators.
+- Smooth piece movement animations and particle effects.
+- Sound effects and screen shake on King capture.
 
-**Prerequisites:**  Node.js
+## 🛠️ Tech Stack
+- HTML5
+- CSS3
+- Vanilla JavaScript (No external libraries or frameworks, except PeerJS for multiplayer)
 
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## 👨‍💻 Author
+**Mahmoud Shoieb**
+- GitHub: [@mahmoud968](https://github.com/mahmoud968)
+- Contact ME: (https://forms.gle/PwkhFD1QyDYxHpPK6)
