@@ -1,0 +1,6 @@
+{
+  "name": "Real-Time Chess | شطرنج الوقت الحقيقي",
+  "description": "لعبة شطرنج حقيقية في الوقت بدون أدوار مع تبريد 5 ثوانٍ لكل قطعة والفوز بأكل الملك.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
